@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Senja — Game Berkebun</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2b2118;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #wrap {
+    width: min(1280px, 100vw);
+    aspect-ratio: 1280 / 720;
+    max-height: 100vh;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    cursor: none;
+    background: #ffe8c2;
+    image-rendering: auto;
+  }
+  noscript { color: #fff7e6; text-align: center; padding: 2em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <noscript>Kebun Senja butuh JavaScript untuk bermain.</noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

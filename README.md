@@ -24,10 +24,10 @@ yang berjalan di browser dari berkas statis, tanpa jaringan.
 
 | Tanaman | Panen | Benih | Jual | Suka musim |
 | --- | --- | --- | --- | --- |
-| Kangkung | 2 hari | Rp3 | Rp8 | Hujan |
-| Cabai | 3 hari | Rp6 | Rp18 | Kemarau |
-| Tomat | 4 hari | Rp10 | Rp30 | Semi |
-| Labu | 5 hari | Rp15 | Rp55 | Gugur |
+| Kangkung | 2 hari | Rp5 | Rp7 | Hujan |
+| Cabai | 3 hari | Rp9 | Rp16 | Kemarau |
+| Tomat | 4 hari | Rp14 | Rp28 | Semi |
+| Labu | 5 hari | Rp22 | Rp50 | Gugur |
 
 ## Jalankan lokal
 
